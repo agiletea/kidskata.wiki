@@ -6,9 +6,9 @@
 #### Description
 When used with numbers, the **for loop** allows you to start at one number and loop through the next numbers in the range until you reach the end number. A loop means that you have to repeat the code inside the loop until you meet a condition
 #### Pseudo Code
-Given a Start number, X
-And an End number, Y
-And a Current number, INDEX
+Given a Start number, **X**
+And an End number, **Y**
+And a Current number, **INDEX**
 
 Start by setting INDEX to be the same X (INDEX = X)
 START LOOP
@@ -18,7 +18,7 @@ END LOOP
 
 #### C Sharp Code
 
-**Verbose (for less experienced programmers) **
+**Verbose (for less experienced programmers)**
 ```C#
 int x = 0;
 int y = 10
@@ -29,7 +29,7 @@ for (index = x; index <= y; index = index + 1)
   // do something inside the loop
 }
 ```
-** Shortened Version (more advanced) **
+**Shortened Version (more advanced)**
 ```C#
 int x = 0;
 int y = 10;
