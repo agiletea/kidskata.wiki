@@ -4,4 +4,4 @@
 
 ### How To's
 - Get Started
-- [Coding Constructs](/agile-tea/kidskata/wiki/Coding-Constructs)
+- [Coding Constructs](/agiletea/kidskata/wiki/Coding-Constructs)
