@@ -1,5 +1,5 @@
-##Getting Started
+## Getting Started
 
-###Tools Needed
+### Tools Needed
 
 - [VS Code](https://code.visualstudio.com/download)
