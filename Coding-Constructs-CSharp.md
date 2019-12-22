@@ -1,57 +1,30 @@
 # C# (CSharp)
 
+## C# (Pronounced C Sharp) is an **object oriented** language. That is to say, you can place code inside of an object called a 'class' and that code then belongs to that class and can only be used within the context of that class. Here's come initial concepts to understand:
+
+1.To create an instance of the class, you can use the **new** keyword. 
+1.The contents of a class are surrounded by curly braces **{** **}**
+1.Contents can be [fields](/agiletea/wiki/Coding-Constructs-Variables), [propeties]() or [methods] to name a few
+1.Contents of a class are referred to as its **[members]**
+1.To be able to create an instance of the class, you need to make it **public**
+1.To be able to access the members of a class, these also need to be **public**
+1.You can write a comment in your code by using **//** at the beginning of the line
+
+### Example
+```C#
+public class Person
+{
+   public string FirstNames;
+   public string LastName;
+}
+
+// to then create an instance of this class:
+Person personInstance = new Person();
+// to set the members of the new instance:
+personInstance.FirstNames = "Ada"
+personInstance.LastName = "Lovelace";
+```
+
 ## Number Ranges
 
-### For Loop
-#### Description
-When used with numbers, the **for loop** allows you to start at one number and loop through the next numbers in the range until you reach the end number. A loop means that you have to repeat the code inside the loop until you meet a condition
-#### Pseudo Code
-Given a Start number, **X**
-And an End number, **Y**
-And a Current number, **INDEX**
-
-Start by setting INDEX to be the same X (INDEX = X)
-START LOOP
-  Whilst the current number, INDEX, is less than or equal to the End number Y (INDEX <= Y)
-  Add on to INDEX (INDEX = INDEX + 1)
-END LOOP
-
-#### C Sharp Code
-
-**Verbose (for less experienced programmers)**
-```C#
-int x = 0;
-int y = 10
-int index;
-
-for (index = x; index <= y; index = index + 1)
-{
-  // do something inside the loop
-}
-```
-**Shortened Version (more advanced)**
-```C#
-int x = 0;
-int y = 10;
-
-for (int index = x; index <y; index++)
-{
-  // do something inside the loop
-}
-```
-#### Examples
-
-Paste the following into the **Main** method of Program.cs of your starter project
-
-```C#
-
-int x = 0;
-int y = 10;
-
-for (int index = x; index <= 10; index++)
-{
-  PrintNumber(index);
-  PrintSpace();
-}
-
-```
+[For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
