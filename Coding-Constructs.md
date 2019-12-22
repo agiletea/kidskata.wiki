@@ -8,7 +8,7 @@ Statements are the instructions within a program, i.e.
 Some languages, like C#, expect all statements to end with a semi-colon (**;**).
 
 ### Keywords
-Code would be difficult for computers to understand if we wrote them in our native language as above. Every language has its own set of keywords that allow it to tell the computer **exactly** what certain statements mean, i.e
+Code would be difficult for computers to understand if we wrote them in our native language as above. Every coding language has its own set of keywords that allow it to tell the computer **exactly** what certain statements mean, i.e
 1. var number = 1
 1. number = number + 1
 1. Write(number)
