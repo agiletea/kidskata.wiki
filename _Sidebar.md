@@ -1,6 +1,6 @@
 * [Home](https://github.com/agiletea/kidskata/wiki)
 * Coding
-** Coiding Sub
+  - Coding Sub
 * Getting Started
 <ul>
   <li> [Home](https://github.com/agiletea/kidskata/wiki) </li>
