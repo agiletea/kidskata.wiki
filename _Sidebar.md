@@ -1,5 +1,5 @@
 <ul>
-  <li>Home</li>
+  <li>[Home](https://github.com/agiletea/kidskata/wiki)</li>
   <li>Coding Constructs
     <ul>
       <li>Coding Constructs - C#
