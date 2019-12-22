@@ -1,4 +1,7 @@
-[Home](https://github.com/agiletea/kidskata/wiki)
+* [Home](https://github.com/agiletea/kidskata/wiki)
+* Coding
+** Coiding Sub
+* Getting Started
 <ul>
   <li> [Home](https://github.com/agiletea/kidskata/wiki) </li>
   <li>Coding Constructs
