@@ -3,6 +3,6 @@
 * [Coding Constructs](https://github.com/agiletea/kidskata/wiki/Coding-Constructs)
   - [C#](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp)
     - [For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
-* [Coding Katas](/agiletea/kidskata/wiki/Coding-Katas)
+* [Coding Katas](agiletea/kidskata/wiki/Coding-Katas)
   - [FizzBuzz]/agiletea/kidskata/wiki/Coding-Katas/FizzBuzz)
     - [C#](/agiletea/kidskata/wiki/Coding-Katas/FizzBuzz/CSharp)
