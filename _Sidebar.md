@@ -4,5 +4,5 @@
   - [C#](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp)
     - [For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
 * [Coding Katas](agiletea/kidskata/wiki/Coding-Katas)
-  - [FizzBuzz]/agiletea/kidskata/wiki/Coding-Katas/FizzBuzz)
+  - [FizzBuzz](/agiletea/kidskata/wiki/Coding-Katas/FizzBuzz)
     - [C#](/agiletea/kidskata/wiki/Coding-Katas/FizzBuzz/CSharp)
