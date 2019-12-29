@@ -10,4 +10,10 @@ If you are using a Windows 10 machine, then you will most likely need the 64 bit
 Save the download and then run the VSCodeUserSetup exe. Head over to your chosen Kata to download its starter project. For this example, we'll use the FizzBuzz kata.
 
 For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.zip)
+
 For Mac/Linux, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.tar.gz)
+
+Unzip/ unpack the downloaded file and you should find a folder called kidskata-1.0. Open VS Code and click on the **'Open folder..'** link:
+![VSCode-Open-Folder](https://user-images.githubusercontent.com/28705512/71558300-727d1280-2a49-11ea-9102-847011b4b6f3.png)
+
+Navigate to where you unpacked your download, e.g. C:\Users\ben\downloads\kidskata-1.0. Keep going until you have found a folder called **FizzBuzz*, then click **Select Folder**
