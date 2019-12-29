@@ -7,7 +7,13 @@ You can download the latest version of VSCode direct from microsoft:
 If you are using a Windows 10 machine, then you will most likely need the 64 bit version (the 32 bit version is for older machines that do not have a lot of memory)
 ![Visual Studio Code Download Page](https://user-images.githubusercontent.com/28705512/71558028-7eb3a080-2a46-11ea-8e75-216180b35424.png)
 
-Save the download and then run the VSCodeUserSetup exe. Head over to your chosen Kata to download its starter project. For this example, we'll use the FizzBuzz kata.
+Save the download and then run the VSCodeUserSetup exe. 
+
+You will also need the appropriate toolkit to build your chosen language. For CSharp, this is will be the [Dotnet Code SDK](https://dotnet.microsoft.com/download).
+
+For Windows 64-bit, download from [here(https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.100-windows-x64-installer)
+
+Once you have installed the above prerequisites, head over to your chosen Kata to download its starter project. For this example, we'll use the FizzBuzz kata.
 
 For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.zip)
 
