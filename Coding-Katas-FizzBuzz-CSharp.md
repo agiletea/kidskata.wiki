@@ -23,10 +23,17 @@ Hit F5 to test you have setup everything correctly. You should see the following
 ## Step 1 - Print numbers from 1 to 20
 
 This step will introduce you to the concept of a [**for loop**](Coding-Constructs-CSharp-ForLoop). The starter code is already setup to allow the user to input a start number and an end number.
-Open **Program.cs** from the folder view. Locate the past of the code that says **START here!
+Open **Program.cs** from the folder view. Locate the part of the code that says **START here!**
 ```csharp
-        static void PrintNumberRange(int startNumber, int endNumber)
-        {
-            // START here!            
-        }
+static void PrintNumberRange(int startNumber, int endNumber)
+{
+      // START here!            
+}
 ```
+Position the cursor after the 'START here!' comment and press ENTER to create a new line. The cursor should still be inside the closing curly bracket '}'.
+Write the code satisfy the following requirements:
+1. A for loop that starts at the startNumber, ends at the end number.
+1. For each iteration of the loop print the current number and then print a space.
+
+**HINTS**
+Have a look at the [**for loop example**](Coding-Constructs-CSharp-ForLoop). Note that in this instance, x is the startNumber and y is the endNumber. 
