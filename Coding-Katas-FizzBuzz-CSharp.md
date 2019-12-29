@@ -49,7 +49,7 @@ Press 'F5' when you're done and your output should look like this if you enter 1
 Have a look at the [**for loop example**](Coding-Constructs-CSharp-ForLoop). Note that in this instance, x is the startNumber and y is the endNumber. 
 
 ## Step 2
-We now have our for loop working so then next step is to replace every number that is a multiple of 3 with the word 'FIZZ'!
+We now have our for loop working so then next step is to replace every number that is a multiple of 3 with the word 'fizz'!
 
 You will be editing the code you have written previously but, instead of always printing a number you need to add some logic.
 
@@ -67,3 +67,20 @@ else
 }
 ```
 - You need to look for number where, when divided by 3, give a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic#modulus-remainder)
+
+Your output should look similar to the following:
+```
+1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz 16 17 fizz 19 buzz
+```
+
+## Step 3
+
+The final stage in FizzBuzz is to amend your code to also check for any number that is a multiple of **5** and to print he word "buzz" instead of that number. If the number is a multiple of both 3 and 5, then you should print out "fizzbuzz" instead.
+
+Your final output should look like this:
+```
+1 2 lucky 4 buzz fizz 7 8 fizz buzz 11 fizz lucky 14 fizzbuzz 16 17 fizz 19 buzz
+```
+
+**HINTS**
+- You will make good use of the [if....else if....else construct](Coding-Constructs-CSharp-Conditional-Checks#else-if) for this stage!
