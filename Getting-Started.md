@@ -11,7 +11,7 @@ Save the download and then run the VSCodeUserSetup exe.
 
 You will also need the appropriate toolkit to build your chosen language. For CSharp, this is will be the [Dotnet Code SDK](https://dotnet.microsoft.com/download).
 
-For Windows 64-bit, download from [here(https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.100-windows-x64-installer)
+For Windows 64-bit, download from [here](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.100-windows-x64-installer)
 
 Once you have installed the above prerequisites, head over to your chosen Kata to download its starter project. For this example, we'll use the FizzBuzz kata.
 
