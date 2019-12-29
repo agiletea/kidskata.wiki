@@ -2,4 +2,4 @@ Each Kata should have its own 'Getting Started' section but, for most coding cha
 
 You can download the latest version of VSCode direct from microsoft:
 
-[https://code.visualstudio.com/download{:target="_blank"}](https://code.visualstudio.com/download)
+[https://code.visualstudio.com/download](https://code.visualstudio.com/download{:target="_blank"})
