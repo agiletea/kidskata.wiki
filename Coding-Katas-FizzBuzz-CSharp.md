@@ -20,6 +20,10 @@ Hit F5 to test you have setup everything correctly. You should see the following
 
 ![VSCode-FizzBuzz-Console-Output-Start](https://user-images.githubusercontent.com/28705512/71558783-a870c580-2a4e-11ea-80e2-170477b95b1b.png)
 
+To get back to your project code, in VS Code, click on the **Explorer** icon
+
+![VSCode-Explorer-Icon](https://user-images.githubusercontent.com/28705512/71559058-93e1fc80-2a51-11ea-8255-d4c879825889.png)
+
 ## Step 1 - Print numbers from 1 to 20
 
 This step will introduce you to the concept of a [**for loop**](Coding-Constructs-CSharp-ForLoop). The starter code is already setup to allow the user to input a start number and an end number.
