@@ -70,7 +70,7 @@ else
 
 Your output should look similar to the following:
 ```
-1 2 fizz 4 buzz fizz 7 8 fizz buzz 11 fizz 13 14 fizzbuzz 16 17 fizz 19 buzz
+1 2 fizz 4 5 fizz 7 8 fizz 5 11 fizz 13 14 15 16 17 fizz 19 20
 ```
 
 ## Step 3
