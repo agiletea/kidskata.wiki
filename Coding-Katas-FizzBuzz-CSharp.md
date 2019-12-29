@@ -1,0 +1,32 @@
+##Getting Started
+
+Make sure you have followed the general [Getting Started](getting-started) instructions to ensure you have the following pre-requisites:
+
+1. VSCode
+1. Dotnet Core SDK
+
+You will need to ensure you have the C# debugger extension installed in VSCode as well
+(Debug -> Install Additional Debuggers -> C#)
+
+Download the FizzBuzz starter project:
+
+For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.zip)
+
+For Mac/Linux, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.tar.gz)
+
+Unpack your download and navigate to it from within VS Code (**Open folder..**)
+
+Hit F5 to test you have setup everything correctly. You should see the following console:
+
+![VSCode-FizzBuzz-Console-Output-Start](https://user-images.githubusercontent.com/28705512/71558783-a870c580-2a4e-11ea-80e2-170477b95b1b.png)
+
+## Step 1 - Print numbers from 1 to 20
+
+This step will introduce you to the concept of a [**for loop**](Coding-Constructs-CSharp-ForLoop). The starter code is already setup to allow the user to input a start number and an end number.
+Open **Program.cs** from the folder view. Locate the past of the code that says **START here!
+```csharp
+        static void PrintNumberRange(int startNumber, int endNumber)
+        {
+            // START here!            
+        }
+```
