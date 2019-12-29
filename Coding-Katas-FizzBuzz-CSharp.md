@@ -55,4 +55,4 @@ You will be editing the code you have written previously but, instead of always 
 
 **HINTS**
 - You will need to use an if/else conditional check - see [here](Coding-Constructs-CSharp-Conditional-Checks)
-- You need to look for number where, when divided by 3, give a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic)
+- You need to look for number where, when divided by 3, give a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic#modulus-remainder)
