@@ -29,3 +29,17 @@ If you've found the right place, you should see the FizzBuzz folder view looks s
 
 ![FizzBuzz-Folder-View](https://user-images.githubusercontent.com/28705512/71558333-f33c0e80-2a49-11ea-9c50-3fb82a197669.png)
 
+Visual Studio Code is a great tool that can be used for lots of different coding language. However, before you can use it on a project, you have to install the debugger for the language of your project if it's not already installed (none are installed to start with).
+
+To do this, click on the **Debug** menu and select **install Additional Debuggers** from the dropdown. A list of available debugger extensions should appear in a window on the left hand side. You want to install the **C#** option:
+
+![VS-Code-Install-Debugger](https://user-images.githubusercontent.com/28705512/71558480-c8eb5080-2a4b-11ea-95d0-797056ebd753.png)
+
+This will install the necessary debugger. You will need to restart VS Code when it prompts you. On restart you should be still inside the FizzBuzz folder. You can now try to run the program to check you have all the pre-requisites installed. Hit **F5** and wait for the program to compile and run. If successful, you should see a console window pop up with as below - inviting you ton input a start number, then an end number:
+
+![VSCode-FizzBuzz-Console-Output](https://user-images.githubusercontent.com/28705512/71558600-22a04a80-2a4d-11ea-993c-390213a64b39.png)
+
+Give it a try and you should see the program print out all the numbers. Press any key to exit and you are now ready to start your first coding kata!
+
+
+
