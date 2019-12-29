@@ -39,5 +39,11 @@ Write the code satisfy the following requirements:
 1. A for loop that starts at the startNumber, ends at the end number.
 1. For each iteration of the loop print the current number and then print a space.
 
+Press 'F5' when you're done and your output should look like this if you enter 1 for the start number and 20 for the end number:
+
+![VSCode-FizzBuzz-Step1-Completed-Console](https://user-images.githubusercontent.com/28705512/71559096-fcc97480-2a51-11ea-9939-87f800c50052.png)
+
+
+
 **HINTS**
 Have a look at the [**for loop example**](Coding-Constructs-CSharp-ForLoop). Note that in this instance, x is the startNumber and y is the endNumber. 
