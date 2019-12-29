@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/agiletea/kidskata/wiki/Getting-Started)
 * [Coding Constructs](https://github.com/agiletea/kidskata/wiki/Coding-Constructs)
   - [C#](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp)
+    - [Conditional Checks](Coding-Constructs-CSharp-Conditional-Checks)
     - [For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
 * [Coding Katas](Coding-Katas)
   - [FizzBuzz](Coding-Katas-FizzBuzz)
