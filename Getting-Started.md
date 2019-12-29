@@ -1,4 +1,4 @@
-Each Kata should have its own 'Getting Started' section but, for most coding challenges, you will need to download Visual Studio Code (VSCode) - a free coding editor and [compiler](/agiletea/wiki/Glossary#compiler).
+Each Kata should have its own 'Getting Started' section but, for most coding challenges, you will need to download Visual Studio Code (VSCode) - a free coding editor and [compiler](Glossary#compiler).
 
 You can download the latest version of VSCode direct from microsoft:
 
