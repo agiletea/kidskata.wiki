@@ -55,4 +55,14 @@ You will be editing the code you have written previously but, instead of always 
 
 **HINTS**
 - You will need to use an if/else conditional check - see [here](Coding-Constructs-CSharp-Conditional-Checks)
+- Don't forget that the code you want to be executed needs to go **inside** the curly braces, i.e.
+ ```
+if (CONDITION)
+{
+  // execute this code
+}
+else
+{
+  // execute this code instead
+}
 - You need to look for number where, when divided by 3, give a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic#modulus-remainder)
