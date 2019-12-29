@@ -6,3 +6,4 @@
 * [Coding Katas](Coding-Katas)
   - [FizzBuzz](Coding-Katas-FizzBuzz)
     - [C#](Coding-Katas-FizzBuzz-CSharp)
+* [Glossary](Glossary)
