@@ -4,6 +4,8 @@
   - [C#](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp)
     - [Conditional Checks](Coding-Constructs-CSharp-Conditional-Checks)
     - [For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
+    - [Maths Arithmetic](Coding-Constructs-CSharp-Mathematics-Arithmetic)
+    - [Condition Maths](Coding-Constructs-CSharp-Conditional-Mathematics)
 * [Coding Katas](Coding-Katas)
   - [FizzBuzz](Coding-Katas-FizzBuzz)
     - [C#](Coding-Katas-FizzBuzz-CSharp)
