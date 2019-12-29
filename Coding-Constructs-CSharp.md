@@ -30,3 +30,7 @@ personInstance.LastName = "Lovelace";
 ## Number Ranges
 
 [For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
+
+## Mathematical Operations
+
+[Arithmetic](Coding-Constructs-CSharp-Maths-Arithmetic)
