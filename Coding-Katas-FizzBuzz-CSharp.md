@@ -1,4 +1,4 @@
-##Getting Started
+## Getting Started
 
 Make sure you have followed the general [Getting Started](getting-started) instructions to ensure you have the following pre-requisites:
 
