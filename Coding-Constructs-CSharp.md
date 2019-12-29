@@ -27,9 +27,13 @@ personInstance.FirstNames = "Ada"
 personInstance.LastName = "Lovelace";
 ```
 
+## Conditional Checks
+
+[Conditional Checks](Coding-Constructs-CSharp-Conditional-Checks)
+
 ## Number Ranges
 
-[For Loop](https://github.com/agiletea/kidskata/wiki/Coding-Constructs-CSharp-ForLoop)
+[For Loop](Coding-Constructs-CSharp-ForLoop)
 
 ## Mathematical Operations
 
