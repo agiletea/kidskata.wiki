@@ -39,7 +39,11 @@ This will install the necessary debugger. You will need to restart VS Code when 
 
 ![VSCode-FizzBuzz-Console-Output](https://user-images.githubusercontent.com/28705512/71558600-22a04a80-2a4d-11ea-993c-390213a64b39.png)
 
-Give it a try and you should see the program print out all the numbers. Press any key to exit and you are now ready to start your first coding kata!
+Give it a try and you should see the program print out the following:
+
+`Program has completed. Press any key to exit`
+
+Press any key to exit and you are now ready to start your first coding kata!
 
 
 
