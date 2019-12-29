@@ -47,3 +47,12 @@ Press 'F5' when you're done and your output should look like this if you enter 1
 
 **HINTS**
 Have a look at the [**for loop example**](Coding-Constructs-CSharp-ForLoop). Note that in this instance, x is the startNumber and y is the endNumber. 
+
+## Step 2
+We now have our for loop working so then next step is to replace every number that is a multiple of 3 with the word 'FIZZ'!
+
+You will be editing the code you have written previously but, instead of always printing a number you need to add some logic.
+
+**HINTS**
+- You will need to use an if/else conditional check - see [here](Coding-Constructs-CSharp-Conditional-Checks)
+- You need to look for number where, when divided by 3, give a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic)
