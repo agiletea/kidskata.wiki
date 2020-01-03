@@ -10,6 +10,8 @@ A application that takes code and converts it into an executable program that ca
 Short for Executable program
 ### Field
 A member variable of a class. Usually only used inside the class.
+### Indentation
+Using spaces or the [Tab] key to align your code from the left hand side. Makes code neater but come languages such as python need this to be able to correctly run the code
 ### Instance
 A variable created as a copy of a class with which you can interact within your code. 
 ### Member
