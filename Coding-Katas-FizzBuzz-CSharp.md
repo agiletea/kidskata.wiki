@@ -51,7 +51,7 @@ Have a look at the [**for loop example**](Coding-Constructs-CSharp-ForLoop). Not
 ## Step 2
 We now have our for loop working so then next step is to replace every number that is a multiple of 3 with the word 'fizz'!
 
-You will be editing the code you have written previously but, instead of always printing a number you need to add some logic.
+You will be editing the code you have written previously but, instead of always printing a number you need to add some conditional logic.
 
 **HINTS**
 - You will need to use an if/else conditional check - see [here](Coding-Constructs-CSharp-Conditional-Checks)
@@ -66,7 +66,7 @@ else
   // execute this code instead
 }
 ```
-- You need to look for number where, when divided by 3, give a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic#modulus-remainder)
+- You need to look out for numbers where, when divided by 3, gives a remainder of 0 - see [here](Coding-Constructs-CSharp-Maths-Arithmetic#modulus-remainder)
 
 Your output should look similar to the following:
 ```
