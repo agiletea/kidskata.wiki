@@ -5,8 +5,8 @@ As well as provided guides for each Kata we have, this wiki aims to provide you 
 
 ### Katas
 #### FizzBuzz
-[CSharp](Coding-Katas-FizzBuzz-CSharp)
-[Python](Coding-Katas-FizzBuzz-Python)
+- [CSharp](Coding-Katas-FizzBuzz-CSharp)
+- [Python](Coding-Katas-FizzBuzz-Python)
 
 ### How To's
 - [Getting Started](Getting-Started)
