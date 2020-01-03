@@ -10,4 +10,4 @@ Happy Coding!
 
 ### Available Languages
 
-[C#](/agiletea/kidskata/wiki/Coding-Katas-FizzBuzz-C-Sharp)
+[C#](/agiletea/kidskata/wiki/Coding-Katas-FizzBuzz-CSharp)
