@@ -26,7 +26,7 @@ Program completed. Press any key to exit
 
 To get back to your project code, in VS Code, click on the **Explorer** icon
 
-![VSCode-Explorer-Icon](https://user-images.githubusercontent.com/28705512/71559058-93e1fc80-2a51-11ea-8255-d4c879825889.png)
+![FizzBuzz-Folder-View-Python](https://user-images.githubusercontent.com/28705512/71734538-1ac51980-2e44-11ea-8bfb-920e7d137b41.png)
 
 ## Step 1 - Print numbers from 1 to 20
 
