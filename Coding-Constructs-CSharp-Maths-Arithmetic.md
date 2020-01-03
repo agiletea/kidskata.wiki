@@ -61,6 +61,6 @@ int y = 2;
 var z = x % y;
 
 // print output (z = 0 as 10 divided by 2 is 5 remainder 0)
-PrintNumber(c);
+PrintNumber(z);
 
 ```
