@@ -22,13 +22,16 @@ Code would be difficult for computers to understand if we wrote them in our nati
 Variables allow a program to 'store' a value in a place so that you can use it later. It's a bit like the M+, MR buttons on a calculator, except you can create as many as you want to give them helpful names! When you write a statement to create a variable it is known as a **declaration** - i.e. you declare a number variable to be the value 1.
 
 #### Examples (CSharp)
+```csharp
 var number = 1;
 var greeting = "Hello World!";
+```
 
 #### Examples (Python)
+```python
 number = 1
 greeting = "Hello World!"
-
+```
 Some language are not worried what sort of value you are storing, whereas others need to know i.e. is it a number, some text, maybe a date etc. The latter are know as **strongly-typed** languages and use keywords to indicate what sort of value a variable is, i.e. for some languages, **int** is a whole number (integer), **string** is a piece of text etc.
 1. int number = 1;
 1. string greeting = "Hello World!";
