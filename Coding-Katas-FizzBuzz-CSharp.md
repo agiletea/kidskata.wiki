@@ -3,16 +3,16 @@
 Make sure you have followed the general [Getting Started](getting-started) instructions to ensure you have the following pre-requisites:
 
 1. <a href="https://code.visualstudio.com/download" target="_blank">https://code.visualstudio.com/download</a>
-1. Dotnet Core SDK
+1. <a href="https://dotnet.microsoft.com/download" target="_blank">Dotnet Core SDK</a>
 
 You will need to ensure you have the C# debugger extension installed in VSCode as well
 (Debug -> Install Additional Debuggers -> C#)
 
 Download the FizzBuzz starter project:
 
-For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.zip)
+For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.1.zip)
 
-For Mac/Linux, download from [here](https://github.com/agiletea/kidskata/archive/v1.0.tar.gz)
+For Mac/Linux, download from [here](https://github.com/agiletea/kidskata/archive/v1.1.tar.gz)
 
 Unpack your download and navigate to it from within VS Code (**Open folder..**)
 
