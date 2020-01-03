@@ -16,6 +16,8 @@ A variable created as a copy of a class with which you can interact within your 
 A 'child' of a class. Can be a field, property, method amongst others
 ### Method
 Code that acts like a function and performs some action or actions
+### Parameter
+A variable passed as input into another method
 ### Property
 A member variable of a class. Often used by other code outside of the class
 ### Variable
