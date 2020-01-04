@@ -10,9 +10,9 @@ You will need to ensure you have the C# debugger extension installed in VSCode a
 
 Download the FizzBuzz starter project:
 
-For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.1.zip)
+For Windows, download from [here](https://github.com/agiletea/kidskata-csharp/archive/v1.0.zip)
 
-For Mac/Linux, download from [here](https://github.com/agiletea/kidskata/archive/v1.1.tar.gz)
+For Mac/Linux, download from [here](https://github.com/agiletea/kidskata-csharp/archive/v1.0.tar.gz)
 
 Unpack your download and navigate to it from within VS Code (**Open folder..**)
 
@@ -84,3 +84,9 @@ Your final output should look like this:
 
 **HINTS**
 - You will make good use of the [if....else if....else construct](Coding-Constructs-CSharp-Conditional-Checks#else-if) for this stage!
+
+## Finished?
+If you have completed the project, or get completely stuck, and would like to view the completed code, you can download it from here:
+
+- [For Windows Users](https://github.com/agiletea/kidskata-csharp/archive/Completed.zip)
+- [For Mac/Linux Users](https://github.com/agiletea/kidskata-csharp/archive/Completed.tar.gz)
