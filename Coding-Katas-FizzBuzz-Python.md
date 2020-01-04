@@ -3,6 +3,7 @@
 Make sure you have followed the general [Getting Started](getting-started) instructions to ensure you have the following pre-requisites:
 
 1. <a href="https://code.visualstudio.com/download" target="_blank">https://code.visualstudio.com/download</a>
+2. The Python engine (https://www.python.org/downloads/)
 
 You will need to ensure you have the Python extension installed in VSCode as well
 (Debug -> Install Additional Debuggers -> 'Python'):
