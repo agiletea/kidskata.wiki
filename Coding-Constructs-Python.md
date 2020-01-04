@@ -2,6 +2,7 @@ Python, like C#, is an **object oriented** language, although there are a lot of
 
 1. Statements in python are declared on a single line. There is no ending character (such as a semi-colon)
 1. There is no 'starting' method for a python program. You simply start writing the code in a file with a **py** extension
+1. Comments start with a **#** followed by a space
 1. Variables do not need to have their type declared or a variable keyword used (index = 0)
 1. Methods are declared using the **def** keyword 
 1. Methods must be declared in your file **before** the code that uses them
