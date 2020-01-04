@@ -86,3 +86,9 @@ Your final output should look like this:
 
 **HINTS**
 - You will make good use of the [if....else if....else construct](Coding-Constructs-Python-Conditional-Checks#else-if) for this stage!
+
+###Finished?
+If you have finished the project or get completely stuck and would like to see the full, completed version, the code can be found:
+
+- [For Windows Users](https://github.com/agiletea/kidskata-python/archive/Completed.zip)
+- [For Mac/Linux Users](https://github.com/agiletea/kidskata-python/archive/Completed.tar.gz)
