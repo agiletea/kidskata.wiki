@@ -8,7 +8,7 @@ for index in range(x, y):
   print(index)
 ```
 
-If you want the stop number to be including in the loop, you need to use the following:
+If you want the stop number to be included in the loop, you need to use the following:
 ```python
 for index in range(x, y+1):
   print(index)
