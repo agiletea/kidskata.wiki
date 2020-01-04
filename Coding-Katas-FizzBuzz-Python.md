@@ -11,9 +11,9 @@ You will need to ensure you have the Python extension installed in VSCode as wel
 
 Download the FizzBuzz starter project:
 
-For Windows, download from [here](https://github.com/agiletea/kidskata/archive/v1.1.zip)
+For Windows, download from [here](https://github.com/agiletea/kidskata-python/archive/v1.0.zip)
 
-For Mac/Linux, download from [here](https://github.com/agiletea/kidskata/archive/v1.1.tar.gz)
+For Mac/Linux, download from [here](https://github.com/agiletea/kidskata-python/archive/v1.0.tar.gz)
 
 Unpack your download and navigate to it from within VS Code (**Open folder..**)
 
