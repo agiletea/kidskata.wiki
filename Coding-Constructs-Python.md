@@ -1,4 +1,4 @@
-Python, like C#, is an **object oriented** language, although there are a lot of differences. The firsty you will notice is that, where C# uses a lot of keywords, semi-colons, brackets and braces to structure its code, Python does not. instead, it uses [**indentation**](Glossary#indentation) to control the flow of code.
+Python, like C#, is an **object oriented** language, although there are a lot of syntactical differences. The first you will notice is that, where C# uses a lot of keywords, semi-colons, brackets and braces to structure its code, Python does not. instead, it uses [**indentation**](Glossary#indentation) to control the flow of code.
 
 1. Statements in python are declared on a single line. There is no ending character (such as a semi-colon)
 1. There is no 'starting' method for a python program. You simply start writing the code in a file with a **py** extension
