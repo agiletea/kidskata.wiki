@@ -11,3 +11,4 @@ Happy Coding!
 ### Available Languages
 
 [C#](/agiletea/kidskata/wiki/Coding-Katas-FizzBuzz-CSharp)
+[Python](Coding-Katas-FizzBuzz-Python)
