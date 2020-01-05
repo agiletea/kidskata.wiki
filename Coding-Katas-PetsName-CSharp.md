@@ -26,7 +26,7 @@ To get back to your project code, in VS Code, click on the **Explorer** icon
 
 ## Step 1
 
-This step will introduce you to the concept of an [**array**](Coding-Constructs-CSharp-Array). 
+This step will introduce you to the concept of an [**array**](Coding-Constructs-CSharp-Arrays). 
 Open **Program.cs** from the folder view. Locate the part of the code that says **start your code here**
 ```csharp
 static void SelectPetsName()
@@ -59,7 +59,7 @@ You will be editing the code you have written previously but remove any code you
 
 **HINTS**
 - You will need to use the [**Random** generator construct](Coding-Constructs-CSharp-Random)
-- Don't forget that you need to create a random number between 0 and 5, assuming you have kept the array number to 6, as items in arrays use a [zero-based index](Coding-Constructs-CSharp-Arrays#Zero-Based-Index). Rather than using the number 5, is there a way you can use the [length of the array](Coding-Constructs-CSharp-Arrays#Length) instead?
+- Don't forget that you need to create a random number between 0 and 5, assuming you have kept the array number to 6, as items in arrays use a [zero-based index](Coding-Constructs-CSharp-Arrays#Zero-Based-Index). Rather than using the number 5, is there a way you can use the [length of the array](Coding-Constructs-CSharp-Arrays#Array-Length) instead?
 
 Your output should look similar to the following:
 ```
