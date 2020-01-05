@@ -10,9 +10,9 @@ You will need to ensure you have the C# debugger extension installed in VSCode a
 
 Download the Pets Name starter project:
 
-For Windows, download from [here](https://github.com/agiletea/kidskata-petsname-csharp/archive/v1.0.zip)
+For Windows, download from [here](https://github.com/agiletea/kidskata-petsname-csharp/archive/v1.1.zip)
 
-For Mac/Linux, download from [here](https://github.com/agiletea/kidskata-petsname-csharp/archive/v1.0.tar.gz)
+For Mac/Linux, download from [here](https://github.com/agiletea/kidskata-petsname-csharp/archive/v1.1.tar.gz)
 
 Unpack your download and navigate to it from within VS Code (**Open folder..**)
 
