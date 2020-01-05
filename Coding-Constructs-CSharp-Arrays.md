@@ -6,6 +6,9 @@ If you know the size of the array but it's long or you need to assign the values
 ```
 string[] arrayOfStrings = new string[10];
 ```
+### Index
+When referring to arrays in code, you access an item in an array (known as an element) by using its **index**. A bit like an index in a book, the index is a number that leads you direct to the element.
+
 ### Zero Based Index
 To access an elements in an array you need to remember that all collections in C# ,(arrays, lists etc.) use a **zero based index**. That is to say the index of the first element is **zero**, not 1. You use the same squared brackets to reference an element at a particular index:
 ```
