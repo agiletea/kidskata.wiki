@@ -22,7 +22,7 @@ Hit F5 to test you have setup everything correctly. You should see the following
 
 To get back to your project code, in VS Code, click on the **Explorer** icon
 
-![VSCode-Explorer-Icon](https://user-images.githubusercontent.com/28705512/71559058-93e1fc80-2a51-11ea-8255-d4c879825889.png)
+![VSCode-Explorer-Icon](https://user-images.githubusercontent.com/28705512/71778805-62fe4c00-2faa-11ea-8906-3054dcb432b4.png)
 
 ## Step 1
 
