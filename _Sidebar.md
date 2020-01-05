@@ -15,4 +15,6 @@
   - [FizzBuzz](Coding-Katas-FizzBuzz)
     - [C#](Coding-Katas-FizzBuzz-CSharp)
     - [Python](Coding-Katas-FizzBuzz-Python)
+  - [Pets Name](Coding-Katas-PetsName)
+    - [C#](Coding-Katas-PetsName-CSharp)
 * [Glossary](Glossary)
