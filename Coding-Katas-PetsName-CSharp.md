@@ -50,7 +50,7 @@ Program has completed.
 ```
 
 **HINTS**
-Have a look at the [**array example**](Coding-Constructs-CSharp-Array#array-length). 
+Have a look at the [**array example**](Coding-Constructs-CSharp-Arrays#array-length). 
 
 ## Step 2
 We now have our array of pet names working so then next step is to create a random index in order to pick the chosen pet's name!
