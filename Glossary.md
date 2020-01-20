@@ -18,6 +18,8 @@ A variable created as a copy of a class with which you can interact within your 
 A 'child' of a class. Can be a field, property, method amongst others
 ### Method
 Code that acts like a function and performs some action or actions
+### Overloaded
+When you have more than one version of the same method, distinguished by different parameters.
 ### Parameter
 A variable passed as input into another method
 ### Property
