@@ -10,10 +10,14 @@ A application that takes code and converts it into an executable program that ca
 Short for Executable program
 ### Field
 A member variable of a class. Usually only used inside the class.
+### Import
+A common keyword used when incorporating other code or libraries into your project
 ### Indentation
 Using spaces or the [Tab] key to align your code from the left hand side. Makes code neater but some languages such as python need this to be able to correctly run the code
 ### Instance
 A variable created as a copy of a class with which you can interact within your code. 
+### Library
+Refers to another block of code, already written, often by someone else, that you can use in your own code
 ### Member
 A 'child' of a class. Can be a field, property, method amongst others
 ### Method
